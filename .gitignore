@@ -1,0 +1,19 @@
+# ROMs originais e builds compilados (não distribuir material protegido por direitos autorais)
+*.nds
+build/
+*.zip
+
+# Cache Python
+tools/__pycache__/
+*.pyc
+__pycache__/
+
+# Arquivos intermediários extraídos da ROM original ou scripts internos de execução
+work/batches_en/
+work/msd_manifest.json
+work/*.NFTR
+work/translate_workflow.py
+
+# Capturas de tela locais de teste
+/menu.png
+/Screenshot_*.png
